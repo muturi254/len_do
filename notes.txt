@@ -1,0 +1,36 @@
+React
+    - Programming
+        - declarative
+            - <p></p>
+        - imperative
+            - document.createElement
+    - Library
+        - alter 
+    - Framework
+        - bootstrap
+    - SPA
+        - no reloading
+    - JSX
+        - javascript and Xml 
+    - Create React App tool
+    - Vite
+    - website
+        - dynamic
+        - static
+    - component
+        - rules
+            - should JSX
+            - one parent
+            - capitalized
+            - Always export as a default
+            - props
+                - Allow to pass data from parent component to child component
+        - interpolation 
+        - class based 
+        - function
+            - state
+            - hooks
+                - class based functionility to function components
+
+Assignments
+1. create 

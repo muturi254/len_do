@@ -1,0 +1,14 @@
+<button onclick="clicked()" onmouseenter="change()">click</button>
+<script>
+    let body = document.getElementsByTagName("body")[0];
+    function clicked() {
+        console.log("i have been clicked");
+        
+    }
+
+    function change() {
+        console.log(body);
+        body.style.background = "red"
+        
+    }
+</script>
